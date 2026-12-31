@@ -43,7 +43,7 @@ const projects = [
 const SLIDE_DELAY = 5000; // Slide interval
 const GAP = 32; // Must match CSS gap
 
-const Projects = ({ className }) => {
+const Projects = ({ className, embedded = false }) => {
   const [index, setIndex] = useState(0);
   const timerRef = useRef(null);
   const slideRef = useRef(null);
