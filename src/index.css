@@ -167,6 +167,13 @@ body {
   font-weight: 700;
 }
 
+.hero-avatar-img {
+  object-fit: cover;
+  object-position: center top;
+  border: 4px solid #38bdf8;
+  display: block;
+}
+
 /* ========================= SECTION BASE ========================= */
 
 /* SCROLL REVEAL — section is always visible, children animate */
