@@ -2,13 +2,29 @@ import React, { useEffect, useRef, useState } from "react";
 
 const projects = [
   {
+    title: "Exam Timetabling Optimisation",
+    desc: [
+      "Built an optimisation model for 800 exams, 16 rooms and 32 timeslots using Answer Set Programming.",
+      "Modelled hard and soft constraints and cut solution cost by 98% (9,882 to 195).",
+    ],
+    tech: ["Clingo", "Answer Set Programming", "Optimisation"],
+    link: "",
+  },
+  {
+    title: "Histopathology Cell Classification",
+    desc: [
+      "Trained and evaluated deep learning models for image classification of colon cancer cells.",
+      "Compared CNN models and selected the final model for evaluation on a held-out test set.",
+    ],
+    tech: ["Python", "PyTorch", "CNN", "Computer Vision"],
+    link: "",
+  },
+  {
     title: "Deepfake Detection",
     desc: ["Built a web-based application to detect whether an uploaded image is real or deepfake using a machine learning model.",
       "Implemented a clean, single-page user interface for seamless image upload and instant prediction results.",
       "Developed the backend using Flask to manage image uploads, preprocessing, and model inference.",
       "Integrated Python-based machine learning pipelines for feature extraction and classification.",
-      "Optimized the application for fast response times and smooth user experience.",
-      "Designed the system with scalability in mind to support future deep learning or video-based detection.",
       "Maintained a modular and well-structured codebase suitable for deployment and further experimentation."
     ],
     tech: ["Python", "Flask", "Machine Learning"],
@@ -18,25 +34,25 @@ const projects = [
     title: "Clothing Review Recommender",
     desc: [
       "Discover clothing you'll love with an NLP-driven recommendation system.",
-      "Analyzes user reviews to understand and match preferences accurately.",
+      "Analyses user reviews to understand and match preferences accurately.",
       "Uses TF-IDF and cosine similarity for intelligent item matching.",
-      "Serves personalized recommendations via a Flask API.",
+      "Serves personalised recommendations via a Flask API.",
       "Features a responsive frontend for a smooth user experience."
     ],
     tech: ["Python", "NLP", "Flask"],
-    link: "#",
+    link: "",
   },
   {
     title: "Pymon Game (OOP)",
     desc: [
       "A Python-based adventure game built with modular Object-Oriented Programming design.",
-      "Utilizes CSV-powered data for dynamic game content and easy data management.",
+      "Utilises CSV-powered data for dynamic game content and easy data management.",
       "Features interactive menus for an engaging and intuitive user experience.",
       "Explore various locations and manage your team throughout the game.",
       "Designed with a user-friendly interface built for easy expansion and future updates."
     ],
     tech: ["Python", "OOP"],
-    link: "#",
+    link: "",
   },
 ];
 
@@ -81,7 +97,10 @@ const Projects = ({ className, embedded = false }) => {
   }, [index]);
 
   return (
-    <section id="projects" className={`projects-section ${embedded ? "projects-embedded" : ""} ${className || ""}`}>
+    <section
+      id="projects"
+      className={`projects-section ${embedded ? "projects-embedded" : ""} ${className || ""}`}
+    >
       {embedded ? (
         <h3 className="section-title subsection-title">Projects</h3>
       ) : (
@@ -122,9 +141,11 @@ const Projects = ({ className, embedded = false }) => {
                 ))}
               </div>
 
-              <a href={p.link} target="_blank" rel="noopener noreferrer" className="project-link">
-                View repo →
-              </a>
+              {p.link && (
+                <a href={p.link} target="_blank" rel="noopener noreferrer" className="project-link">
+                  View repo →
+                </a>
+              )}
             </article>
           ))}
         </div>
