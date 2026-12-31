@@ -618,6 +618,12 @@ body {
   transition-delay: 0.5s;
 }
 
+.contact-icon {
+  font-size: 1.6rem;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
 .contact-btn:hover::before {
   transform: translateY(50%);
   transition-delay: 0.5s;
