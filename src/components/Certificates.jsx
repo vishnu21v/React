@@ -1,5 +1,7 @@
 import React, { useEffect, useRef } from "react";
 
+// Matches the Certifications line of the resume and LinkedIn.
+// Add a "link" when you have a public certificate URL; cards without one show no button.
 const certificates = [
   {
     title: "Python Basics",
@@ -9,12 +11,22 @@ const certificates = [
   {
     title: "Machine Learning",
     img: "https://live.staticflickr.com/65535/53899235528_414cab1796.jpg",
-    link: "#",
+    link: "",
   },
   {
-    title: "UX Design",
+    title: "Foundations of User Experience (UX) Design",
     img: "https://live.staticflickr.com/65535/53899585713_3cdac9e60c_w.jpg",
-    link: "#",
+    link: "",
+  },
+  {
+    title: "Google Data Analytics: Foundations: Data, Data, Everywhere",
+    img: "",
+    link: "",
+  },
+  {
+    title: "DSCubed Kaggle Competition (Sem 1 2026)",
+    img: "",
+    link: "",
   },
 ];
 
@@ -77,14 +89,20 @@ export default function Certificates({ className }) {
               <div className="flip-card">
                 <div className="flip-card-inner">
                   <div className="flip-card-front">
-                    <img src={cert.img} alt={cert.title} className="cerimg" />
+                    {cert.img ? (
+                      <img src={cert.img} alt={cert.title} className="cerimg" />
+                    ) : (
+                      <h2 style={{ padding: "1.5rem", textAlign: "center" }}>{cert.title}</h2>
+                    )}
                   </div>
 
                   <div className="flip-card-back">
                     <h2>{cert.title}</h2>
-                    <a href={cert.link} target="_blank" rel="noreferrer">
-                      View Certificate →
-                    </a>
+                    {cert.link && (
+                      <a href={cert.link} target="_blank" rel="noreferrer">
+                        View Certificate →
+                      </a>
+                    )}
                   </div>
                 </div>
               </div>
