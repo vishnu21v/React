@@ -1,4 +1,5 @@
 import React from "react";
+import profilePhoto from "../assets/vishnu.jpg";
 
 const Hero = ({ className }) => {
   return (
@@ -20,8 +21,11 @@ const Hero = ({ className }) => {
         </div>
       </div>
       <div className="hero-photo">
-        {/* replace with your image */}
-        <div className="hero-avatar">V</div>
+        <img
+          src={profilePhoto}
+          alt="Vishnu Vaitheeswaran"
+          className="hero-avatar hero-avatar-img"
+        />
       </div>
       </div>
 
