@@ -81,8 +81,12 @@ const Projects = ({ className }) => {
   }, [index]);
 
   return (
-    <section id="projects" className={`projects-section ${className || ""}`}>
-      <h2 className="section-title">Projects</h2>
+    <section id="projects" className={`projects-section ${embedded ? "projects-embedded" : ""} ${className || ""}`}>
+      {embedded ? (
+        <h3 className="section-title subsection-title">Projects</h3>
+      ) : (
+        <h2 className="section-title">Projects</h2>
+      )}
 
       <div
         className="projects-slider"
