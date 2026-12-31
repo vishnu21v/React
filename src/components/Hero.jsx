@@ -1,5 +1,5 @@
 import React from "react";
-import profilePhoto from "src/assets/vishnu.png";
+import profilePhoto from "../assets/vishnu.png";
 
 const Hero = ({ className }) => {
   return (
