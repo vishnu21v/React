@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 
-const ROLE_TEXT = "Frontend & AI Developer";
+const ROLE_TEXT = "AI Graduate";
 
 const waveVariants = {
   initial: { rotate: 0 },
@@ -98,18 +98,17 @@ const About = ({ className }) => {
         </p>
 
         <p>
-          I'm a Computer Science Engineering graduate currently pursuing a
-          Master's in Artificial Intelligence at the Royal Melbourne Institute
-          of Technology (RMIT). I specialize in software development and modern
-          web development, building clean, scalable, and user-focused solutions.
-          Alongside my studies, I work as a freelance developer, helping
-          startups and small businesses create high-performing websites and
-          applications with a strong focus on usability, performance, and
-          real-world impact.
+          I'm a recent Master of Artificial Intelligence graduate from RMIT
+          University, Melbourne, with a Bachelor of Technology in Computer
+          Science. In my industry capstone project with Your Accessible Flight,
+          I built Go backend components for a generative AI airport assistant
+          that grounds LLM answers in verified flight data, with safety checks,
+          unit tests and error analysis. My projects cover deep learning,
+          computer vision, NLP, optimisation and web development.
         </p>
 
         <p>
-          Right now I'm focusing on React, REST APIs, and deploying small apps.
+          I'm seeking graduate or junior roles in AI, machine learning and data in Australia.
         </p>
 
       </div>
