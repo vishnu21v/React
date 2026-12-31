@@ -1,65 +1,41 @@
 import React from "react";
-
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
-  faGithub,
-  faFlickr,
-  faHtml5,
-  faCss3Alt,
-  faJs,
-  faPython,
-  faJava,
-  faFigma,
-  faGitAlt,
-} from "@fortawesome/free-brands-svg-icons";
+  SiPython, SiGo, SiPytorch, SiScikitlearn, SiPandas, SiNumpy,
+  SiPostgresql, SiMysql, SiJavascript, SiTypescript, SiReact,
+  SiNextdotjs, SiFlask, SiDotnet, SiDocker, SiLinux, SiGit, SiGithub,
+} from "react-icons/si";
+import { FaAws, FaRobot, FaBrain, FaEye, FaDatabase } from "react-icons/fa";
+
+// Matches the Technical Skills section of the resume
+const skillList = [
+  { name: "Python", icon: SiPython },
+  { name: "Go", icon: SiGo },
+  { name: "Generative AI / LLMs", icon: FaRobot },
+  { name: "Machine Learning", icon: FaBrain },
+  { name: "PyTorch", icon: SiPytorch },
+  { name: "scikit-learn", icon: SiScikitlearn },
+  { name: "Computer Vision", icon: FaEye },
+  { name: "Pandas", icon: SiPandas },
+  { name: "NumPy", icon: SiNumpy },
+  { name: "SQL", icon: FaDatabase },
+  { name: "PostgreSQL", icon: SiPostgresql },
+  { name: "MySQL", icon: SiMysql },
+  { name: "JavaScript", icon: SiJavascript },
+  { name: "TypeScript", icon: SiTypescript },
+  { name: "React", icon: SiReact },
+  { name: "Next.js", icon: SiNextdotjs },
+  { name: "Flask", icon: SiFlask },
+  { name: ".NET", icon: SiDotnet },
+  { name: "AWS", icon: FaAws },
+  { name: "Docker", icon: SiDocker },
+  { name: "Linux", icon: SiLinux },
+  { name: "Git", icon: SiGit },
+  { name: "GitHub", icon: SiGithub },
+];
 
 const Skills = ({ className }) => {
-  const skills = [
-    { name: "Github", icon: faGithub },
-    { name: "Flickr", icon: faFlickr },
-    { name: "HTML", icon: faHtml5 },
-    { name: "CSS", icon: faCss3Alt },
-    { name: "JS", icon: faJs },
-    { name: "Python", icon: faPython },
-    { name: "Java", icon: faJava },
-    { name: "Figma", icon: faFigma },
-    { name: "Git", icon: faGitAlt },
-    { name: "Github", icon: faGithub },
-    { name: "Flickr", icon: faFlickr },
-    { name: "HTML", icon: faHtml5 },
-    { name: "CSS", icon: faCss3Alt },
-    { name: "JS", icon: faJs },
-    { name: "Python", icon: faPython },
-    { name: "Java", icon: faJava },
-    { name: "Figma", icon: faFigma },
-    { name: "Git", icon: faGitAlt },
-    { name: "Github", icon: faGithub },
-    { name: "Flickr", icon: faFlickr },
-    { name: "HTML", icon: faHtml5 },
-    { name: "CSS", icon: faCss3Alt },
-    { name: "JS", icon: faJs },
-    { name: "Python", icon: faPython },
-    { name: "Java", icon: faJava },
-    { name: "Figma", icon: faFigma },
-    { name: "Git", icon: faGitAlt },
-    { name: "Github", icon: faGithub },
-    { name: "Flickr", icon: faFlickr },
-    { name: "HTML", icon: faHtml5 },
-    { name: "CSS", icon: faCss3Alt },
-    { name: "JS", icon: faJs },
-    { name: "Python", icon: faPython },
-    { name: "Java", icon: faJava },
-    { name: "Figma", icon: faFigma },
-    { name: "Git", icon: faGitAlt },
-    { name: "Github", icon: faGithub },
-    { name: "Flickr", icon: faFlickr },
-    { name: "HTML", icon: faHtml5 },
-    { name: "CSS", icon: faCss3Alt },
-    { name: "JS", icon: faJs },
-    { name: "Python", icon: faPython },
-    { name: "Java", icon: faJava },
-    { name: "Figma", icon: faFigma },
-  ];
+  // Repeated so the scrolling strip stays full on wide screens
+  const skills = [...skillList, ...skillList];
 
   return (
     <section className={`${className} reveal`} id="skills">
@@ -68,12 +44,15 @@ const Skills = ({ className }) => {
       <div className="container skills">
         <div className="scroller">
           <ul className="scroller_content">
-            {[...skills, ...skills].map((skill, index) => (
-              <li key={index}>
-                <FontAwesomeIcon icon={skill.icon} />
-                <span>{skill.name}</span>
-              </li>
-            ))}
+            {[...skills, ...skills].map((skill, index) => {
+              const Icon = skill.icon;
+              return (
+                <li key={index}>
+                  <Icon />
+                  <span>{skill.name}</span>
+                </li>
+              );
+            })}
           </ul>
         </div>
       </div>
