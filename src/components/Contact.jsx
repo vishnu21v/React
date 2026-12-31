@@ -1,4 +1,5 @@
 import React from "react";
+import { FaPhoneAlt, FaEnvelope, FaLinkedin, FaGithub, FaWhatsapp } from "react-icons/fa";
 
 const Contact = ({ className }) => {
   return (
@@ -18,19 +19,12 @@ const Contact = ({ className }) => {
 
 
           <div className="contact-buttons">
-            <a
-              href="tel:+61477317492"
-              className="contact-btn"
-            >
-
-              📞 
+            <a href="tel:+61477317492" className="contact-btn" aria-label="Call Vishnu">
+              <FaPhoneAlt className="contact-icon" />
             </a>
 
-            <a
-              href="mailto:vishnuvaitheeswaran2002@gmail.com"
-              className="contact-btn"
-            >
-              ✉️ 
+            <a href="mailto:vishnuvaitheeswaran2002@gmail.com" className="contact-btn" aria-label="Email Vishnu">
+              <FaEnvelope className="contact-icon" />
             </a>
 
             <a
@@ -38,8 +32,9 @@ const Contact = ({ className }) => {
               target="_blank"
               rel="noopener noreferrer"
               className="contact-btn"
+              aria-label="Vishnu on LinkedIn"
             >
-              🔗 
+              <FaLinkedin className="contact-icon" />
             </a>
 
             <a
@@ -47,17 +42,19 @@ const Contact = ({ className }) => {
               target="_blank"
               rel="noopener noreferrer"
               className="contact-btn"
+              aria-label="Vishnu on GitHub"
             >
-              💻 
+              <FaGithub className="contact-icon" />
             </a>
 
             <a
-              href="https://wa.me/+61477317492"
+              href="https://wa.me/61477317492"
               target="_blank"
               rel="noopener noreferrer"
               className="contact-btn"
+              aria-label="Message Vishnu on WhatsApp"
             >
-              💬 
+              <FaWhatsapp className="contact-icon" />
             </a>
          </div>
         </div>
