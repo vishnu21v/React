@@ -4,7 +4,7 @@ import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import About from "./components/About";
 import Skills from "./components/Skills";
-import Projects from "./components/Projects";
+import Experience from "./components/Experience";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import Certificates from "./components/Certificates";
@@ -21,7 +21,7 @@ function App() {
         <Hero className="section" />
         <About className="section" />
         <Skills className="section" />
-        <Projects className="section" />
+        <Experience className="section" />
         <Certificates className="section" />
         <Contact className="section" />
       </main>

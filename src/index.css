@@ -274,6 +274,63 @@ body {
   animation-play-state: paused;
 }
 
+
+/* ========================= EXPERIENCE ========================= */
+
+
+.experience-section {
+  padding: 4rem 1rem 2rem;
+  margin-left: 5%;
+  margin-right: 5%;
+}
+
+.experience-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.experience-card {
+  flex: none;
+}
+
+.experience-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.experience-head h3 {
+  margin-bottom: 0.25rem;
+}
+
+.experience-dates {
+  color: var(--accent);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.experience-company {
+  color: var(--muted);
+  font-style: italic;
+  font-size: 0.92rem;
+  margin-bottom: 1rem;
+}
+
+.projects-embedded {
+  padding: 3rem 0 0;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.subsection-title {
+  font-size: clamp(1.25rem, 3vw, 1.6rem);
+}
+
 /* ========================= PROJECTS ========================= */
 .projects-section {
   padding: 4rem 1rem 2rem;

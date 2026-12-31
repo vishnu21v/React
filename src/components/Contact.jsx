@@ -12,7 +12,7 @@ const Contact = ({ className }) => {
             <li><a href="#home" className="silky-vertical">Home</a></li>
             <li><a href="#about" className="silky-vertical">About</a></li>
             <li><a href="#skills" className="silky-vertical">Skills</a></li>
-            <li><a href="#projects" className="silky-vertical">Projects</a></li>
+            <li><a href="#experience" className="silky-vertical">Experience</a></li>
             <li><a href="#certificates" className="silky-vertical">Certificates</a></li>
           </ul>
 
