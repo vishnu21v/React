@@ -37,6 +37,9 @@ export default function Certificates({ className }) {
   const isPausedRef = useRef(false);
 
   useEffect(() => {
+
+    if (window.matchMedia("(max-width: 768px)").matches) return;
+
     const track = trackRef.current;
     const speed = 0.35; // scrolling speed
     const gap = 32;
