@@ -40,7 +40,7 @@ export default function Certificates({ className }) {
     const track = trackRef.current;
     const speed = 0.35; // scrolling speed
     const gap = 32;
-    const cardWidth = 400 + gap;
+    const cardWidth = 420 + gap;
 
     // Clone the first few cards to prevent gap
     const clones = Array.from(track.children).map((child) => child.cloneNode(true));
