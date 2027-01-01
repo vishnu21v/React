@@ -25,7 +25,7 @@ const certificates = [
   },
   {
     title: "DSCubed Kaggle Competition (Sem 1 2026)",
-    img: "https://live.staticflickr.com/65535/55737889214_5226938a73_b.jpg",
+    img: "https://live.staticflickr.com/65535/55737889214_9fd1dd196a_b.jpg",
     link: "https://credsverse.com/credentials/94decaba-26ee-4fbf-b8bf-a799ad0631e0?preview=1",
   },
 ];
