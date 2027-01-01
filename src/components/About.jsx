@@ -108,7 +108,7 @@ const About = ({ className }) => {
         </p>
 
         <p>
-          I'm seeking graduate or junior roles in AI, machine learning and data in Australia.
+          I'm seeking graduate roles in AI, machine learning and data in Australia.
         </p>
 
       </div>
