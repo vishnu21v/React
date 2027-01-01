@@ -11,22 +11,22 @@ const certificates = [
   {
     title: "Machine Learning",
     img: "https://live.staticflickr.com/65535/53899235528_414cab1796.jpg",
-    link: "",
+    link: "https://live.staticflickr.com/65535/53899235528_414cab1796.jpg",
   },
   {
     title: "Foundations of User Experience (UX) Design",
     img: "https://live.staticflickr.com/65535/53899585713_3cdac9e60c_w.jpg",
-    link: "",
+    link: "https://www.coursera.org/account/accomplishments/verify/RQ976Q5JK4F6",
   },
   {
     title: "Google Data Analytics: Foundations: Data, Data, Everywhere",
-    img: "",
-    link: "",
+    img: "https://live.staticflickr.com/65535/55737839213_4b8c1755a2_b.jpg",
+    link: "https://www.coursera.org/account/accomplishments/verify/JR4MKTQ9ZSP8",
   },
   {
     title: "DSCubed Kaggle Competition (Sem 1 2026)",
-    img: "",
-    link: "",
+    img: "https://live.staticflickr.com/65535/55737889214_5226938a73_b.jpg",
+    link: "https://credsverse.com/credentials/94decaba-26ee-4fbf-b8bf-a799ad0631e0?preview=1",
   },
 ];
 
